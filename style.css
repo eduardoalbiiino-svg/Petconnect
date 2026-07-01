@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img {
+    width: 120px;
+    height: auto;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf8f4;
+    color: #333;
+    line-height: 1.6;
+}
+.topo {
+    background-color: #8B5E3C;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.topo h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.topo a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.topo a:hover {
+    color: #FFD700;
+}
+
+
+section {
+    background-color: white;
+    width: 85%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #8B5E3C;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    background-color: #8B5E3C;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #fff3e8;
+}
+
+.tabela div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #8B5E3C;
+}
+
+.botao {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: #388E3C;
+}
+
+
+footer {
+    background-color: #8B5E3C;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+
+    .topo {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .topo a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    section {
+        width: 95%;
+        padding: 20px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    input,
+    select {
+        width: 100%;
+    }
+
+    .botao {
+        width: 100%;
+        padding: 15px;
+    }
+
+    footer {
+        padding: 15px;
+        font-size: 14px;
+    }
+}
